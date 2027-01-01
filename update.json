@@ -1,9 +1,9 @@
 {
-  "versionCode": 39,
-  "versionName": "1.5.4",
-  "apkUrl": "https://github.com/bkttt111/WorkBuddy2API-Release/releases/download/v1.5.4/WorkBuddy2API-v1.5.4.apk",
-  "changelog": "1. 检查更新与公告拆分为两个独立弹窗：公告可关闭（「知道了」/「今日不再显示」），更新弹窗为强制更新，只能选择「立即更新」或「退出软件」，按返回键同样视为退出软件。\n2. 启动时先展示公告，关闭后若发现新版本会立即弹出强制更新弹窗；下载失败会带着原因重新弹出强制弹窗。\n3. 已下载的更新包在授予「安装未知应用」权限后可直接继续安装，不重复下载。\n4. 同步 workbuddy2api-hub v2.9.6：刷新状态机、错误冷却矩阵、慢速调度、模型降级链、积分口径修正、账号代理槽与会话心跳。\n5. 用量仪表盘、本机自产设备令牌、底栏精简保持不变。",
+  "versionCode": 40,
+  "versionName": "1.0.1",
+  "apkUrl": "https://github.com/bkttt111/WorkBuddy2API-Release/releases/download/v1.0.1/WPool-v1.0.1.apk",
+  "changelog": "1. 应用更名为 WPool，版本号升级至 1.0.1。\n2. 右上角铃铛改为拉取最新公告（不再显示「最近活动」日志）；点击后随时弹出最新公告，不受「今日不再显示」限制。\n3. 有未读公告时，右上角铃铛显示灰色小圆点角标；查看公告（启动自动弹出或点击铃铛）后自动标记已读、灰点消失，有新公告时再次出现。\n4. 公告弹窗标题更新为「WPool公告」，内容为欢迎语与 QQ 交流群 1047162604。\n5. 更新弹窗保持强制更新（仅「立即更新」/「退出软件」），与公告弹窗相互独立。",
   "forceUpdate": true,
-  "size": 16372419,
-  "sha256": "0eea85963cb93aebd2eee739f86a22862ac671b0ca8084a58d22b0332409540f"
+  "size": 16537463,
+  "sha256": "c7e25f1ec8ab0d94404bbb1f957167436a7af92669cd6a2e594fef3e1434772e"
 }
