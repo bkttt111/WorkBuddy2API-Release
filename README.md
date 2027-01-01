@@ -6,4 +6,4 @@ WorkBuddy2API Native（Android）的更新与公告发布仓库。
 - `announcement.json`：启动公告（id / enabled / title / content），App 启动时自动拉取并弹出。
 - APK 安装包放在 GitHub Releases（tag `v<versionName>`）。
 
-当前版本：1.5.3 (38)。
+当前版本：1.5.4 (39)。
