@@ -1,9 +1,0 @@
-{
-  "versionCode": 40,
-  "versionName": "1.0.1",
-  "apkUrl": "https://github.com/bkttt111/WorkBuddy2API-Release/releases/download/v1.0.1/WPool-v1.0.1.apk",
-  "changelog": "1. 应用更名为 WPool，版本号升级至 1.0.1。\n2. 右上角铃铛改为拉取最新公告（不再显示「最近活动」日志）；点击后随时弹出最新公告，不受「今日不再显示」限制。\n3. 有未读公告时，右上角铃铛显示灰色小圆点角标；查看公告（启动自动弹出或点击铃铛）后自动标记已读、灰点消失，有新公告时再次出现。\n4. 公告弹窗标题更新为「WPool公告」，内容为欢迎语与 QQ 交流群 1047162604。\n5. 更新弹窗保持强制更新（仅「立即更新」/「退出软件」），与公告弹窗相互独立。",
-  "forceUpdate": true,
-  "size": 16537463,
-  "sha256": "c7e25f1ec8ab0d94404bbb1f957167436a7af92669cd6a2e594fef3e1434772e"
-}
