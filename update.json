@@ -1,0 +1,9 @@
+{
+  "versionCode": 41,
+  "versionName": "1.0.2",
+  "apkUrl": "https://github.com/bkttt111/WorkBuddy2API-Release/releases/download/v1.0.2/WPool-v1.0.2.apk",
+  "changelog": "1. 修复全新安装 1.0.1 的用户扫码登录时报 no such column: needs_relogin，导致登录轮询失败的问题。\n2. 数据库升级到 v15，覆盖安装自动补齐缺失列；已有账号、API Key、设备令牌与用量记录不受影响，无需卸载重装。\n3. 设置页设备令牌入口与详情页精简，去掉说明性小字与「国内版防踢」字样；检查更新空闲时不再显示说明副标题。",
+  "forceUpdate": true,
+  "size": 16537463,
+  "sha256": "d9e0e0e0a8d9ca35c4f81a8cf08a42afc6fc516cecb269a703e2a5e32740dbed"
+}
