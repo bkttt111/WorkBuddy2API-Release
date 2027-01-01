@@ -1,9 +1,9 @@
 {
-  "versionCode": 38,
-  "versionName": "1.5.3",
-  "apkUrl": "https://github.com/bkttt111/WorkBuddy2API-Release/releases/download/v1.5.3/WorkBuddy2API-v1.5.3.apk",
-  "changelog": "1. 新增「检查更新」与公告：从 GitHub 仓库拉取 update.json / announcement.json，应用内下载并调用系统安装器。\n2. 底栏精简为 概览 / 账号 / 应用 / 设置，模型目录与成长中心移入设置。\n3. 新增用量仪表盘：时间/区域筛选、六项指标、趋势与分布、用量明细。\n4. 同步 workbuddy2api-hub v2.9.6：刷新状态机、错误冷却矩阵、慢速调度、模型降级链、积分口径修正、账号代理槽与会话心跳。",
-  "forceUpdate": false,
-  "size": 16372419,
-  "sha256": "b351940207413aec40b8ef3c4964d66007b2eefc696965376fc24b709e14ca12"
+    "versionCode":  39,
+    "versionName":  "1.5.4-test",
+    "apkUrl":  "https://github.com/bkttt111/WorkBuddy2API-Release/releases/download/v1.5.3/WorkBuddy2API-v1.5.3.apk",
+    "changelog":  "1. 新增「检查更新」与公告：从 GitHub 仓库拉取 update.json / announcement.json，应用内下载并调用系统安装器。\n2. 底栏精简为 概览 / 账号 / 应用 / 设置，模型目录与成长中心移入设置。\n3. 新增用量仪表盘：时间/区域筛选、六项指标、趋势与分布、用量明细。\n4. 同步 workbuddy2api-hub v2.9.6：刷新状态机、错误冷却矩阵、慢速调度、模型降级链、积分口径修正、账号代理槽与会话心跳。",
+    "forceUpdate":  false,
+    "size":  16372419,
+    "sha256":  "b351940207413aec40b8ef3c4964d66007b2eefc696965376fc24b709e14ca12"
 }
